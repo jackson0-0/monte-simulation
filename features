@@ -1,0 +1,41 @@
+features
+expected value
+percentage move required
+risk value risk/reward
+
+itm - tells you probabillity of bring right,
+
+prenium - this is how much you pay per share in option or the money you recieve after you sell an option
+
+prenium = intrensic + extrensic
+intrensic value = stock price - strike
+extrensic value =
+time remaining, volitility, probabillity of movement, market demand
+
+how prenium affects profit
+strike + prenium = profit
+Call strike = 270
+Premium = $3.50
+that means you need to hit 273.5 to profit
+preniums based off of -
+stock price
+volitility
+time remaining
+interest rate
+supply and demand
+market fear
+
+bascially when you buy an option you are paying the prenium
+the prenium is (stock price - strike price) plus intrensic
+total profit would basically be expected payoff - prenium
+itm tells you if the options finishes in the money
+-but this doesn't account for prenium
+-so inorder to find probabillity of profit
+Final Price > Strike + Premium
+
+call
+-above strike linear linear profit
+-below profit diminishes
+put
+-above strike profit diminishes
+-below strike profit linear profit

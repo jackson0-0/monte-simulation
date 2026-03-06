@@ -1,38 +1,107 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+body {
+  margin: 0;
+  background-color: #0f1117;
+  font-family: Arial, Helvetica, sans-serif;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.app-container {
+  padding: 60px;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.title {
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.input-section input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  width: 180px;
+}
+
+.button {
+  padding: 10px 20px;
+  background-color: #2d6cdf;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #1f4fbf;
+}
+
+/* probably don't need this class anymore but keeping it just in case */
+.table-container {
+  margin-top: 30px;
+  overflow-x: auto;
+}
+
+.strike-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #0f172a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.strike-table thead {
+  background-color: #1e293b;
+}
+
+.strike-table th {
+  padding: 14px;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.strike-table td {
+  padding: 16px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.strike-table tbody tr {
+  border-bottom: 1px solid #1e293b;
+  transition: background 0.2s ease;
+}
+
+.strike-table tbody tr:hover {
+  background-color: #1e293b;
+}
+
+/* these aren't used yet but might add color coding per column later */
+.call-col {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.put-col {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.strike-col {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.chain-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
 }
