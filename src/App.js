@@ -18,14 +18,17 @@ function App() {
     setError("");
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/simulate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ticker_symbol: ticker,
-          expiration_date: expiration,
-        }),
-      });
+      const res = await fetch(
+        "https://monte-simulation-production.up.railway.app/simulate",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            ticker_symbol: ticker,
+            expiration_date: expiration,
+          }),
+        },
+      );
 
       const result = await res.json();
 
